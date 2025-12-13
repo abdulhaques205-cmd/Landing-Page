@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Modern Landing Page</title>
+
+<style>
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+font-family: 'Segoe UI', sans-serif;
+}
+
+/* ---------------- NAVBAR ---------------- */
+nav {
+display: flex;
+justify-content: space-between;
+align-items: center;
+background: #ffffff;
+padding: 15px 60px;
+box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.logo {
+font-size: 24px;
+font-weight: bold;
+color: #e63946;
+}
+
+nav ul {
+list-style: none;
+display: flex;
+gap: 30px;
+}
+
+nav ul li {
+cursor: pointer;
+font-weight: 500;
+color: #333;
+transition: color 0.3s;
+}
+
+nav ul li:hover {
+color: #e63946;
+}
+
+/* ---------------- HERO SECTION ---------------- */
+.hero {
+height: 90vh;
+background: linear-gradient(
+rgba(0,0,0,0.5),
+rgba(0,0,0,0.5)
+), url(../116.jpg) center/cover no-repeat;
+display: flex;
+align-items: center;
+justify-content: center;
+text-align: center;
+color: white;
+padding: 20px;
+}
+
+.hero h1 {
+font-size: 50px;
+margin-bottom: 15px;
+}
+
+.hero p {
+font-size: 18px;
+max-width: 650px;
+margin-bottom: 25px;
+line-height: 1.6;
+}
+
+.hero button {
+padding: 12px 30px;
+background: #e63946;
+color: white;
+border: none;
+border-radius: 30px;
+font-size: 16px;
+cursor: pointer;
+transition: background 0.3s, transform 0.2s;
+}
+
+.hero button:hover {
+background: #d62828;
+transform: scale(1.05);
+}
+
+/* ---------------- FEATURES SECTION ---------------- */
+.features {
+padding: 70px 40px;
+text-align: center;
+background: #f9f9f9;
+}
+
+.features h2 {
+font-size: 34px;
+margin-bottom: 50px;
+color: #333;
+}
+
+.feature-boxes {
+display: flex;
+justify-content: center;
+gap: 30px;
+flex-wrap: wrap;
+}
+
+.box {
+width: 280px;
+background: white;
+padding: 30px;
+border-radius: 12px;
+box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+transition: transform 0.3s;
+}
+
+.box:hover {
+transform: translateY(-10px);
+}
+
+.box h3 {
+font-size: 22px;
+margin-bottom: 10px;
+color: #e63946;
+}
+
+.box p {
+font-size: 15px;
+color: #555;
+}
+
+/* ---------------- ABOUT SECTION ---------------- */
+.about {
+padding: 70px 40px;
+text-align: center;
+}
+
+.about h2 {
+font-size: 32px;
+margin-bottom: 20px;
+}
+
+.about p {
+max-width: 700px;
+margin: auto;
+line-height: 1.7;
+color: #555;
+}
+
+/* ---------------- CONTACT SECTION ---------------- */
+.contact {
+padding: 60px 40px;
+text-align: center;
+background: #e63946;
+color: white;
+}
+
+.contact h2 {
+font-size: 32px;
+margin-bottom: 15px;
+}
+
+.contact button {
+margin-top: 20px;
+padding: 12px 28px;
+background: white;
+color: #e63946;
+border: none;
+border-radius: 30px;
+font-size: 16px;
+cursor: pointer;
+transition: transform 0.2s;
+}
+
+.contact button:hover {
+transform: scale(1.05);
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav>
+<div class="logo">MyLanding</div>
+<ul>
+<li>Home</li>
+<li>Features</li>
+<li>About</li>
+<li>Contact</li>
+</ul>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+<div>
+<h1>Build Your Future With Modern Web Design</h1>
+<p>Create stunning, user-friendly websites with simplicity, beauty, and speed. Start learning and building today.</p>
+<button>Get Started</button>
+</div>
+</section>
+
+<!-- FEATURES -->
+<section class="features">
+<h2>Our Features</h2>
+<div class="feature-boxes">
+<div class="box">
+<h3>Fast</h3>
+<p>Optimized for performance and speed.</p>
+</div>
+<div class="box">
+<h3>Responsive</h3>
+<p>Looks great on mobile, tablet & desktop.</p>
+</div>
+<div class="box">
+<h3>Modern</h3>
+<p>Clean UI with latest design trends.</p>
+</div>
+</div>
+</section>
+
+<!-- ABOUT -->
+<section class="about">
+<h2>About Us</h2>
+<p>
+We help beginners and professionals learn modern web design techniques and build real-world projects with confidence.
+</p>
+</section>
+
+<!-- CONTACT -->
+<section class="contact">
+<h2>Ready to Start?</h2>
+<p>Join us and begin your web design journey today.</p>
+<button>Contact Us</button>
+<br>
+safeehulhaque@gmail.com
+<br>
++923103984889
+
+</body>
+</html>
